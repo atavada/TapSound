@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TapSound.Application/TapSound.Application.csproj" />
+    <Project Path="src/TapSound.Core/TapSound.Core.csproj" />
+    <Project Path="src/TapSound.Infrastructure/TapSound.Infrastructure.csproj" />
+    <Project Path="src/TapSound.UI/TapSound.UI.csproj" />
+  </Folder>
+</Solution>
