@@ -1,0 +1,35 @@
+# Build output
+**/bin/
+**/obj/
+**/out/
+**/publish/
+
+# Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Visual Studio / VS Code / IDE caches
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Test artifacts
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# NuGet and package artifacts
+*.nupkg
+*.snupkg
+
+# Logs and runtime temp files
+*.log
+*.tmp
+
+# OS files (macOS / Windows)
+.DS_Store
+Thumbs.db
